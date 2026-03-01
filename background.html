@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Layout</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#parent{
+    min-height: 100vh;
+    background-image: url("https://www.freevector.com/uploads/vector/preview/43051/vecteezySummerSweetki0521_rev_generated.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px;
+}
+
+.child{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(0,0,0,0.5);
+}
+
+.child img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+<div id="parent">
+    <div class="child">
+        <img src="https://i.pinimg.com/564x/5a/f9/14/5af9144bbada407a926afb335672ec68.jpg" alt="Food 1">
+    </div>
+
+    <div class="child">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzFBi9RTSHLaApz-q-aQeMRZWbr2RA-OC77w&s" alt="Food 2">
+    </div>
+
+    <div class="child">
+        <img src="https://www.keep-calm-and-eat-ice-cream.com/wp-content/uploads/2022/09/Pistachio-ice-cream-hero-06.jpg" alt="Food 3">
+    </div>
+</div>
+</body>
+</html>
